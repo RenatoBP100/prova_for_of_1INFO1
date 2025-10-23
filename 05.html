@@ -6,5 +6,19 @@ Peça para o usuário para digitar uma letra.
 Usando for...of, crie um novo array contendo apenas as cidades da lista original que começam com a letra informada pelo usuário.
 Ao final, exiba o novo array com as cidades que atenderam a condição estabelecida.
     */
-   
+//Entrada
+let cidades = ["Recife", "Salvador", "Rio de Janeiro", "São Paulo", "Manaus"];
+alert(cidades)
+let letra = prompt("Digite uma letra que é a primeira letra dessa cidades").trim().toUpperCase();
+let cidadesNova = [];
+//Processamento
+for(let i of cidades){
+    if(i.indexOf(letra) === 0){
+    cidadesNova.push(i)
+    }
+
+}
+
+//Saida
+alert(cidadesNova)
 </script>

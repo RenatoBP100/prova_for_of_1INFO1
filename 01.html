@@ -6,5 +6,20 @@ O programa deve primeiro pedir ao usuário para adicionar um novo número à lis
 Depois, usando for...of, o programa deve percorrer o array e calcular a soma apenas dos números pares.
 Ao final, exiba a soma total dos números pares encontrados.
     */
+//Entrada   
+let numeros = [15, 8, 90, 75, 102, 6, 43];
+alert(numeros)
+let novoNum = Number(prompt("Me informe um numero para adicionar a lista"))
+let soma = 0;
+//Processamento
+numeros.push(novoNum)
+for(let item of numeros){
+    if(item % 2 == 0){
+        soma = item + soma 
+    }
+}
 
+
+//Saida
+alert(soma);
 </script>

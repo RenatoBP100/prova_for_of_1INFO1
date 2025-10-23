@@ -6,5 +6,22 @@ usuariosCadastrados = ['admin', 'julia', 'pedro', 'lucas'];
 Peça para o usuário inserir o seu próprio nome.
 Valide se o nome inserido pelo usuário consta na lista, retornando para o usuário se ele está cadastrado ou não.
     */
-   
+//Entrada
+let usuarios = ['admin', 'julia', 'pedro', 'lucas'];
+let inserir = prompt("Me informe um nome para poder entrar")
+let informacao = 0;
+
+
+//Processamento
+for(let i of usuarios){
+    if(usuarios.includes(inserir) == true){
+        alert("Você esta cadastrado")
+    }
+    else if (usuarios.includes(inserir)){
+        alert("Você não esta cadastrado")
+    }
+}
+
+
+//saida
 </script>

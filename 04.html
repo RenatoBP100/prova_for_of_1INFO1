@@ -5,5 +5,24 @@ Dado o Array [33, 5, 88, 12, 91, 25], peça para o usuário inserir um novo núm
 Depois, usando for...of, encontre qual é a quantidade de números ímpares presentes no Array.
 Apresente para o usuário a quantidade de números ímpares.
     */
-   
+//Entrada
+let numeros = [33, 5, 88, 12, 91, 25];
+alert(numeros)
+let adNum = Number(prompt("Me informe um novo numero para lista"));
+let soma = 0;
+
+
+//Processamento
+numeros.push(adNum);
+for(let i of numeros){
+    if(i % 2 != 0 ){
+soma += 1
+    }
+
+    
+}
+
+
+//Saida
+alert(soma)
 </script>

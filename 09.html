@@ -7,5 +7,20 @@ Porém os produtos disponíveis no mercado são:
 const itensDisponiveis = ['maçã', 'pão', 'leite', 'manteiga', 'café'];
 Apresente para o usuário quais itens ele conseguirá comprar no mercado.
     */
-   
+//Entrada
+let listaDeCompras = ['pão', 'queijo', 'leite', 'suco'];
+alert(`Essa é a sua lista de compra`)
+alert(listaDeCompras)
+let itensDisponiveis = ['maçã', 'pão', 'leite', 'manteiga', 'café'];
+alert(`E isso é o que tem no mercado`);
+alert(itensDisponiveis)
+//Processamento
+for(let i of listaDeCompras){
+    if(itensDisponiveis.includes(i) == true ){
+        alert(i)
+    }
+}
+
+
+//Saida
 </script>

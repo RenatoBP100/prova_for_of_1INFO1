@@ -6,5 +6,20 @@ Peça ao usuário para inserir um novo nome no array.
 Em seguida, utilizando for...of, conte quantos nomes na lista possuem mais de 5 caracteres. 
 Apresente para o usuário qual o número total de nomes longos encontrados.
     */
-   
+//Entrada
+let nomes = ["Ana", "Carlos", "Beatriz", "Augusto", "Fernanda"];
+alert(nomes)
+let addNome = prompt("Me fale um numero para adcionar a lista").trim().toLowerCase();
+let soma = 0;
+//Processamento
+nomes.push(addNome)
+for(let item of nomes){
+    if(item.length >= 5){
+        soma += 1;
+    }
+}
+
+//Saida
+alert(soma);
+
 </script>

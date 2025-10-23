@@ -6,5 +6,20 @@ Peça ao usuário para inserir um novo nome no array.
 Em seguida, utilizando for...of, conte quantos nomes na lista possuem menos de 5 caracteres. 
 Apresente para o usuário qual o número total de nomes curtos encontrados.
     */
-   
+//Entrada
+let nomes = ["Ana", "Carlos", "Beatriz", "Ivo", "Fernanda", "Eder"];
+alert(nomes)
+let adNome = prompt("Me informe um nome para adcionar a essa lista").trim();
+soma = 0;
+
+//Processamento
+nomes.push(adNome)
+for(let i of nomes){
+    if(i.length < 5){
+soma += 1
+    }
+}
+
+//Saida
+alert(`Essa é a quantidade de nomes curtos ${soma}`)   
 </script>

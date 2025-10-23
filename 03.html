@@ -6,5 +6,22 @@ Peça ao usuário um percentual de desconto que será aplicado nos preços que e
 Usando for...of, calcule o preço total da compra, aplicando o desconto informado pelo usuário apenas nos produtos que custam mais de R$ 60,00.
 Apresente para o usuário qual será o valor final da compra.
     */
-   
+//Entrada
+let compras = [50.00, 15.50, 120.00, 80];
+alert(compras)
+let desconto = Number(prompt("Me informe quanto vc vai descontar"));
+let soma = 0;
+
+//Processamento
+for(let i of compras){
+    if(i >= 60){
+        soma = i *desconto/100
+        soma = i - soma
+//Saida        
+       alert(soma)
+    }
+     
+}
+
+
 </script>
